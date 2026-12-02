@@ -29,7 +29,7 @@ if (args.includes('--help') || args.includes('-h')) {
       '  LUMOZ_API_KEY=lmz_... npx -y lumoz-mcp',
       '',
       'Environment variables:',
-      '  LUMOZ_API_KEY   Your LumozAI API key (https://lumozai.com/api-keys)',
+      '  LUMOZ_API_KEY   Your LumozAI API key (https://lumozai.com/panel#api-keys)',
       `  LUMOZ_MCP_URL   Optional endpoint override (default: ${DEFAULT_ENDPOINT})`,
       '  LUMOZ_DEBUG     Set to 1 to log debug messages to stderr',
       '',

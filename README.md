@@ -10,7 +10,7 @@ Official Model Context Protocol (MCP) server for [LumozAI](https://lumozai.com/m
 
 ## Quick Start
 
-Get an API key at [lumozai.com/api-keys](https://lumozai.com/api-keys) (free discovery tools work without a key).
+Get an API key at [lumozai.com/panel#api-keys](https://lumozai.com/panel#api-keys) (free discovery tools work without a key).
 
 ### Option 1: Remote HTTP (Claude Code, Cursor, Windsurf)
 
@@ -71,7 +71,7 @@ Get an API key at [lumozai.com/api-keys](https://lumozai.com/api-keys) (free dis
 
 | Variable | Required | Description |
 |---|---|---|
-| `LUMOZ_API_KEY` | For paid generation | Your LumozAI API key from [lumozai.com/api-keys](https://lumozai.com/api-keys) |
+| `LUMOZ_API_KEY` | For paid generation | Your LumozAI API key from [lumozai.com/panel#api-keys](https://lumozai.com/panel#api-keys) |
 | `LUMOZ_MCP_URL` | No | Custom MCP endpoint (default: `https://lumozai.com/api/mcp`) |
 | `LUMOZ_DEBUG` | No | Set to `1` to log bridge debug messages to `stderr` |
 

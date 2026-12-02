@@ -25,7 +25,7 @@
       "environmentVariables": [
         {
           "name": "LUMOZ_API_KEY",
-          "description": "LumozAI API key from https://lumozai.com/api-keys",
+          "description": "LumozAI API key from https://lumozai.com/panel#api-keys",
           "isRequired": false,
           "isSecret": true
         }
