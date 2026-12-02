@@ -1,0 +1,35 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-10-17/server.schema.json",
+  "name": "io.github.LumozAI-com/lumoz-mcp",
+  "description": "Official LumozAI MCP server for 73+ generative AI models: images, async video, TTS with lip-sync visemes, BGM, SFX, rigged 3D game characters, prop kits, 2D cutout rigs, vision, and verified agent skills.",
+  "status": "active",
+  "repository": {
+    "url": "https://github.com/LumozAI-com/lumoz-mcp",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://lumozai.com/api/mcp"
+    }
+  ],
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "lumoz-mcp",
+      "version": "1.0.0",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "LUMOZ_API_KEY",
+          "description": "LumozAI API key from https://lumozai.com/api-keys",
+          "isRequired": false,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}

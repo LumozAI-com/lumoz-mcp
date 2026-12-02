@@ -1,0 +1,45 @@
+{
+  "name": "lumoz-mcp",
+  "version": "1.0.0",
+  "description": "Official LumozAI MCP Server — 73+ generative AI models for images, video, TTS, lip-sync, music, SFX, 3D rigged game assets, 2D rigged characters, vision, and verified agent skills.",
+  "type": "module",
+  "bin": {
+    "lumoz-mcp": "bin/lumoz-mcp.js"
+  },
+  "main": "./bin/lumoz-mcp.js",
+  "files": [
+    "bin/",
+    "README.md",
+    "LICENSE",
+    "server.json"
+  ],
+  "scripts": {
+    "start": "node ./bin/lumoz-mcp.js"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "lumozai",
+    "ai",
+    "image-generation",
+    "video-generation",
+    "3d-assets",
+    "tts",
+    "claude",
+    "cursor",
+    "windsurf"
+  ],
+  "author": "LumozAI <support@lumozai.com>",
+  "homepage": "https://lumozai.com/mcp",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/LumozAI-com/lumoz-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/LumozAI-com/lumoz-mcp/issues"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
