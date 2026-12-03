@@ -64,6 +64,7 @@ Get an API key at [lumozai.com/panel#api-keys](https://lumozai.com/panel#api-key
 - **Build a playable 3D game in Claude with Lumoz MCP:** [lumozai.com/use-cases/make-3d-game-with-claude-mcp](https://lumozai.com/use-cases/make-3d-game-with-claude-mcp)
 - **Create UGC product videos end-to-end with Lumoz MCP:** [lumozai.com/use-cases/make-ugc-video-with-lumozai-mcp](https://lumozai.com/use-cases/make-ugc-video-with-lumozai-mcp)
 - **Full MCP Documentation:** [lumozai.com/mcp](https://lumozai.com/mcp)
+- **Community & Discussion:** [Join our Discord](https://discord.gg/T9BApvVY9)
 
 ---
 
